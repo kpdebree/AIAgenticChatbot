@@ -1,0 +1,33 @@
+default_intents:
+  - Inform           # give information
+  - Inquire          # ask for information
+  - Carouse          # befriend
+  - Antagonize       # opposite of befriend
+  - Accuse           # use private knowledge to antagonize
+  - Defend           # use private knowledge to defend/befriend
+  - Reflect          # summarize knowledge
+  - Reevaluate       # reorganize or reprioritize agendas/quests
+  - Observe          # brings local knowledge into context
+  - Pass             # skips turn
+  - End Scene
+
+intrigue:
+  - Falsely Accuse   # use false knowledge to antagonize
+  - Falsely Defend   # use false knowledge to defend
+  - Spy              # gather private knowledge (intrigue Observe)
+  - Seduce           # intrigue version of Carouse
+  - Bribe            # intrigue version of Offer
+  - Blackmail        # intrigue version of Demand
+
+diplomacy:
+  - Negotiate
+  - Offer
+  - Demand
+
+combat:
+  - Threaten
+  - Attack           # starts combat
+  - Retreat          # ends combat or withdraws
+
+learning:
+  - Examine          # gather information about objects
